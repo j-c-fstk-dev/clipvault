@@ -24,7 +24,7 @@
   <img src="docs/screenshots/dark.png" alt="ClipVault in the dark theme: a floating glass sidebar with categories and a grid of copied text, links, images and files grouped by day" width="820">
 </p>
 
-> **Status:** actively developed — the current release is 0.2.1. See the
+> **Status:** actively developed — the current release is 0.3.0. See the
 > [Changelog](CHANGELOG.md) and the [Roadmap](#-roadmap).
 
 ## ✨ Features
@@ -214,6 +214,7 @@ clipvault/
 - [x] **0.1.1:** open with, follow moved files, background snapshots, image files as images
 - [x] **0.2.0:** macOS-inspired redesign
 - [x] **0.2.1:** smooth scrolling in dialogs, English and Portuguese
+- [x] **0.3.0:** `Ctrl+Super+V` shortcut, macOS groundwork and clipboard capture (in testing)
 - [ ] **macOS** — in progress, see [docs/macos-port.md](docs/macos-port.md)
 - [ ] **Later:** `.rpm`, Flatpak, AUR, Wayland, auto-update, cloud sync (paid plans)
 
