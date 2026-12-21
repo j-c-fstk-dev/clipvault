@@ -6,26 +6,26 @@ All notable changes to ClipVault are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-21
+
+### Changed
+
+- The default show/hide shortcut is now `Ctrl+Super+V` (`Super` is the
+  Windows key; `Ctrl+Cmd+V` on macOS), because `Ctrl+Shift+V` is paste in
+  terminals and paste as plain text in many apps. Settings that still have
+  `Ctrl+Shift+V` are moved to the new default once; it can be chosen again
+  in Settings
+- Groundwork for macOS: code that depends on the operating system moved to
+  `src-tauri/src/platform/` (Linux behavior is unchanged), and CI also builds
+  and tests on macOS
+
 ### Added
 
-- macOS: ClipVault records copies (text with formatting, links, images,
-  Finder files) and copies items back. Content marked by password managers
-  is skipped. When macOS asks for permission to read the clipboard, the
-  sidebar explains where to allow it and opens System Settings
-- The *macOS preview* workflow builds a test `.dmg` (Apple Silicon and Intel)
-
-### Changed
-
-- The default show/hide shortcut is now `Ctrl+Super+V` (`Ctrl+Cmd+V` on
-  macOS), because `Ctrl+Shift+V` is paste in terminals and paste as plain
-  text in many apps. Settings that still have `Ctrl+Shift+V` are moved to
-  the new default once; it can be chosen again in Settings
-
-### Changed
-
-- Groundwork for macOS: code that depends on the operating system moved to
-  `src-tauri/src/platform/` (Linux behavior is unchanged), CI also builds and
-  tests on macOS, and `docs/macos-port.md` describes the port
+- macOS (in testing, not in the release packages yet): ClipVault records
+  copies (text with formatting, links, images, Finder files) and copies items
+  back, skipping content marked by password managers. When macOS asks for
+  permission to read the clipboard, the sidebar explains where to allow it.
+  The *macOS preview* workflow builds a test `.dmg`; see `docs/macos-port.md`
 
 ## [0.2.1] - 2026-10-21
 
@@ -125,7 +125,8 @@ Runs on X11 desktops (XFCE, MATE, Cinnamon, KDE on X11…).
 - Content marked secret by password managers is never stored; capture can
   be paused
 
-[Unreleased]: https://github.com/j-c-fstk-dev/clipvault/compare/v0.2.1...HEAD
+[Unreleased]: https://github.com/j-c-fstk-dev/clipvault/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/j-c-fstk-dev/clipvault/compare/v0.2.1...v0.3.0
 [0.2.1]: https://github.com/j-c-fstk-dev/clipvault/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/j-c-fstk-dev/clipvault/compare/v0.1.1...v0.2.0
 [0.1.1]: https://github.com/j-c-fstk-dev/clipvault/compare/v0.1.0...v0.1.1

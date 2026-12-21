@@ -24,7 +24,7 @@
   <img src="docs/screenshots/dark.png" alt="ClipVault no tema escuro: barra lateral de vidro com categorias e uma grade de textos, links, imagens e arquivos copiados, agrupados por dia" width="820">
 </p>
 
-> **Status:** em desenvolvimento ativo — a versão atual é a 0.2.1. Veja o
+> **Status:** em desenvolvimento ativo — a versão atual é a 0.3.0. Veja o
 > [Changelog](CHANGELOG.md) (em inglês) e o [Roadmap](#-roadmap).
 
 ## ✨ Recursos
@@ -187,6 +187,7 @@ A estrutura do projeto está descrita no [README em inglês](README.md#project-s
 - [x] **0.1.1:** abrir com, seguir arquivos movidos, cópias em segundo plano, arquivos de imagem como imagens
 - [x] **0.2.0:** novo visual inspirado no macOS
 - [x] **0.2.1:** rolagem suave nas janelas, inglês e português
+- [x] **0.3.0:** atalho `Ctrl+Super+V`, base e captura no macOS (em teste)
 - [ ] **macOS** — em andamento, veja [docs/macos-port.md](docs/macos-port.md) (em inglês)
 - [ ] **Depois:** `.rpm`, Flatpak, AUR, Wayland, atualização automática, sincronização na nuvem (planos pagos)
 
